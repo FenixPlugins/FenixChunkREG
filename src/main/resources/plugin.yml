@@ -1,0 +1,16 @@
+name: FenixChunkREG
+main: me.fenix.chunkreg.FenixChunkREG
+version: 1.0.0
+api-version: 1.16
+author: Fenix
+commands:
+  fenixchunkreg:
+    description: Основная команда плагина FenixChunkREG
+    usage: /fenixchunkreg <give|reload>
+permissions:
+  fenixchunkreg.give:
+    description: Позволяет выдавать прогрузчик чанков
+    default: op
+  fenixchunkreg.reload:
+    description: Позволяет перезагружать конфиг
+    default: op

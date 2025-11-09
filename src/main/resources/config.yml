@@ -1,0 +1,12 @@
+# FenixChunkREG Configuration
+
+# Блок, который будет использоваться как прогрузчик чанков
+chunk-block: BEACON
+
+# Сообщения
+messages:
+  no-permission: "&cУ вас нет прав на использование этой команды!"
+  player-not-found: "&cИгрок не найден!"
+  given-loader: "&aВы выдали блок прогрузчика игроку &e%player%!"
+  received-loader: "&aВы получили блок прогрузчика!"
+  reloaded: "&aКонфиг успешно перезагружен!"
